@@ -1,12 +1,15 @@
 const express=require("express");
 const app=express();
 
-app.use("/test",(req,res)=>{
-    res.send("test url is created test");
-});
-app.use("/hello",(req,res)=>{
-    res.send("hello url is created hello");
-});
+app.get("/user",(req,res)=>{
+    res.send({"fisrtname":"pavitra","lastname":"herakal"});
+})
+app.post("/user",(req,res)=>{
+    res.send("user is successfully  added");
+})
+app.delete("/user",(req,res)=>{
+    res.send("user is deleted succesfully");
+})
 app.use("/",(req,res)=>{
     res.send("welcome pavitra");
 })
